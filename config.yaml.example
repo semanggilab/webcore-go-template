@@ -106,8 +106,7 @@ redis:
 kafka:
   brokers:
     - "localhost:9092"
-  client_id: konsolidator-api
-  consumer_group_id: konsolidator-group
+  group_id: konsolidator-group
   topics:
     - konsolidator-topic
 
