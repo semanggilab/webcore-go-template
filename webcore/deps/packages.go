@@ -1,4 +1,4 @@
-package main
+package deps
 
 import (
 	dummy "github.com/semanggilab/webcorego-template-mod"

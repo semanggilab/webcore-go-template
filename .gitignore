@@ -2,3 +2,4 @@ main
 tmp/
 config.yaml
 access.yaml
+install/

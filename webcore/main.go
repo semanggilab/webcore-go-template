@@ -4,6 +4,7 @@ import (
 	"context"
 	"log"
 
+	"github.com/semanggilab/webcorego-template-app/deps"
 	"github.com/webcore-go/webcore/app/config"
 	"github.com/webcore-go/webcore/app/core"
 	"github.com/webcore-go/webcore/app/out"
@@ -21,7 +22,7 @@ func main() {
 	out.SetEnvironment(cfg.App.Environment)
 
 	// Initialize application
-	application := core.NewApp(ctx, &cfg, APP_LIBRARIES, APP_PACKAGES)
+	application := core.NewApp(ctx, &cfg, deps.APP_LIBRARIES, deps.APP_PACKAGES)
 
 	// Start the application
 	if err := application.Start(); err != nil {
