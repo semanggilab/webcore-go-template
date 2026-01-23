@@ -2,9 +2,9 @@ package deps
 
 import (
 	postgres "github.com/webcore-go/lib-postgres"
+	"github.com/webcore-go/webcore/adapter/auth/apikey"
+	"github.com/webcore-go/webcore/adapter/authstore/yaml"
 	"github.com/webcore-go/webcore/app/core"
-	"github.com/webcore-go/webcore/lib/auth/apikey"
-	"github.com/webcore-go/webcore/lib/authstore/yaml"
 	// "github.com/webcore-go/lib-mysql"
 	// "github.com/webcore-go/lib-mongo"
 	// "github.com/webcore-go/lib-redis"

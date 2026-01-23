@@ -5,10 +5,10 @@ import (
 	"github.com/semanggilab/webcorego-template-mod/handler"
 	"github.com/semanggilab/webcorego-template-mod/repository"
 	"github.com/semanggilab/webcorego-template-mod/service"
-	appConfig "github.com/webcore-go/webcore/app/config"
 	"github.com/webcore-go/webcore/app/core"
-	"github.com/webcore-go/webcore/app/loader"
-	"github.com/webcore-go/webcore/app/logger"
+	appConfig "github.com/webcore-go/webcore/infra/config"
+	"github.com/webcore-go/webcore/infra/logger"
+	"github.com/webcore-go/webcore/port"
 )
 
 const (
@@ -56,7 +56,7 @@ func (m *Module) Init(ctx *core.AppContext) error {
 	// Initialize module components
 	// if lib, ok := libmanager.GetSingletonInstance(lName); ok {
 	if lib, ok := core.Instance().Context.GetDefaultSingletonInstance("database"); ok {
-		db := lib.(loader.IDatabase)
+		db := lib.(port.IDatabase)
 		m.repository = repository.NewRepository(ctx, m.config, db)
 		m.service = service.NewService(ctx, m.repository)
 		m.handler = handler.NewHandler(ctx, m.service)

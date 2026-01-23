@@ -3,7 +3,7 @@ package repository
 import (
 	"github.com/semanggilab/webcorego-template-mod/config"
 	"github.com/webcore-go/webcore/app/core"
-	"github.com/webcore-go/webcore/app/loader"
+	"github.com/webcore-go/webcore/port"
 )
 
 type IDummyRepository interface {
@@ -11,12 +11,12 @@ type IDummyRepository interface {
 }
 
 type DummyRepository struct {
-	Connnection loader.IDatabase
+	Connnection port.IDatabase
 	Context     *core.AppContext
 	Config      *config.ModuleConfig
 }
 
-func NewRepository(wctx *core.AppContext, config *config.ModuleConfig, conn loader.IDatabase) *DummyRepository {
+func NewRepository(wctx *core.AppContext, config *config.ModuleConfig, conn port.IDatabase) *DummyRepository {
 	return &DummyRepository{
 		Config:      config,
 		Connnection: conn,

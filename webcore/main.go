@@ -5,9 +5,9 @@ import (
 	"log"
 
 	"github.com/semanggilab/webcorego-template-app/deps"
-	"github.com/webcore-go/webcore/app/config"
 	"github.com/webcore-go/webcore/app/core"
 	"github.com/webcore-go/webcore/app/out"
+	"github.com/webcore-go/webcore/infra/config"
 )
 
 func main() {
